@@ -1,0 +1,13 @@
+*.tar.gz
+*.zip
+data/
+lab8/data/
+*.csv
+*.png
+
+Tema2/imagebits
+Tema2/land_patches
+
+*.vec
+
+Lab 2 - K-means clustering-20251013/FCPS
